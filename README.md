@@ -13,13 +13,12 @@
 ### 👨‍💻 About me
 
 - 🎓 Apprentice in **application development** (Fachinformatiker Anwendungsentwicklung), based in Germany
-- 🔭 Currently learning **C++** and **Java**
-- 🎬 I run a small side business for **video editing and social media**
+- 🔭 Currently learning **C++**, **Python** and **Java**
 - 🌱 Building up my GitHub as a portfolio: small projects, lots of learning in public
 
 ### 🛠️ Tools & tech
 
-Languages<br> <img src="https://skillicons.dev/icons?i=cpp,java,lua,html&theme=dark" alt="C++, Java, Lua, HTML" />
+Languages<br> <img src="https://skillicons.dev/icons?i=cpp,java,lua,html&theme=dark" alt="C++, Python, Java, Lua, HTML" />
 
 Systems<br> <img src="https://skillicons.dev/icons?i=apple,windows,linux&theme=dark" alt="macOS, Windows, Linux" />
 
