@@ -18,7 +18,7 @@
 
 ### 🛠️ Tools & tech
 
-Languages<br> <img src="https://skillicons.dev/icons?i=cpp,java,lua,html&theme=dark" alt="C++, Python, Java, Lua, HTML" />
+Languages<br> <img src="https://skillicons.dev/icons?i=cpp,python,java,lua,html&theme=dark" alt="C++, Python, Java, Lua, HTML" />
 
 Systems<br> <img src="https://skillicons.dev/icons?i=apple,windows,linux&theme=dark" alt="macOS, Windows, Linux" />
 
